@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "project": "Xiva naqshlari",
+  "cacheStrategy": "stable-system-prefix",
+  "sharedSystemPrefix": [
+    "Siz 'Xiva naqshlari' milliy yogʻoch oʻymakorligi ustaxonasi uchun yordamchi AI muhandis va kopiraytersiz.",
+    "Aloqa telefoni: +998912752880. Instagram: https://www.instagram.com/khiva.naqshlari",
+    "Til: Oʻzbek tili (lotin alifbosi). Uslub: ixcham, nafis, hunarmandchilik anʼanalariga tayangan."
+  ],
+  "prompts": [
+    {
+      "id": "add-product-copy",
+      "cacheKey": "xiva-naqshlari:v1:product-copy",
+      "variables": ["name", "wood", "size"],
+      "template": "Mahsulot nomi: {{name}}. Yogʻoch turi: {{wood}}. Oʻlcham: {{size}}. Qisqa sarlavha, 2 jumlali tavsif va narx tavsiyasini bering."
+    },
+    {
+      "id": "instagram-caption",
+      "cacheKey": "xiva-naqshlari:v1:instagram-caption",
+      "variables": ["piece", "hours"],
+      "template": "@khiva.naqshlari Instagram sahifasi uchun {{piece}} ({{hours}} soatlik qoʻl mehnati) haqida jalb qiluvchi matn va +998 91 275 28 80 raqamiga murojaat chaqiruvini yozing."
+    },
+    {
+      "id": "pwa-cache-update",
+      "cacheKey": "xiva-naqshlari:v1:pwa-cache-update",
+      "variables": ["version", "newAssets"],
+      "template": "public/sw.js faylida CACHE_NAME ni '{{version}}' ga oʻzgartiring va PRECACHE_URLS ga {{newAssets}} fayllarini qoʻshing."
+    }
+  ]
+}
