@@ -35,19 +35,19 @@ export const PIECE_META: Record<
 > = {
   lagancha: {
     name: 'Bezakli Lagancha',
-    previewSrc: '/assets/images/hero-vessel.jpg',
+    previewSrc: './assets/images/hero-vessel.jpg',
     baseAdd: 0,
     subtitle: 'Xiva anʼanaviy islimiy naqshli lagancha',
   },
   quticha: {
     name: 'Zargarlik Qutisi',
-    previewSrc: '/assets/images/showcase-workshop.jpg',
+    previewSrc: './assets/images/showcase-workshop.jpg',
     baseAdd: 90000,
     subtitle: 'Girih bezakli qoʻl mehnati sandiqchasi',
   },
   lavh: {
     name: 'Oʻymakor Lavh',
-    previewSrc: '/assets/images/carved-relief.jpg',
+    previewSrc: './assets/images/carved-relief.jpg',
     baseAdd: 60000,
     subtitle: 'Yaxlit yogʻochdan oʻyilgan yigʻma kitob lavhi',
   },
@@ -66,25 +66,25 @@ export const SIZE_OPTIONS: {
 
 export const SHOWCASE_STAGES = [
   {
-    src: '/assets/images/showcase-studio.jpg',
+    src: './assets/images/showcase-studio.jpg',
     alt: 'Xiva naqshlari — qora yongʻoq yogʻochidan oʻyilgan bezakli lagancha galereya toshida',
     title: 'Chuqur Islimiy Naqsh',
     sub: 'Xiva ustalari qoʻlida qora yongʻoqdan oʻyilgan bezakli lagancha',
   },
   {
-    src: '/assets/images/showcase-courtyard.jpg',
+    src: './assets/images/showcase-courtyard.jpg',
     alt: 'Quyoshli milliy hovlida anorlar va choy piyolalari bilan bezatilgan yogʻoch lagancha',
     title: 'Hovli va Dasturxon Fayzi',
     sub: 'Tabiiy zigʻir moyi bilan namlikdan himoyalangan yuza',
   },
   {
-    src: '/assets/images/showcase-workshop.jpg',
+    src: './assets/images/showcase-workshop.jpg',
     alt: 'Ustaxonada oʻymakorlik iskanalari, naqshinkor zargarlik qutisi va lavh',
     title: 'Xiva Ustaxona Anʼanasi',
     sub: 'Qoʻlda bolgʻalangan iskana izlari bilan yaratilgan lavh va quticha',
   },
   {
-    src: '/assets/images/showcase-interior.jpg',
+    src: './assets/images/showcase-interior.jpg',
     alt: 'Zamonaviy yorugʻ xonadonda travertin javon ustidagi yogʻoch bezak buyumi',
     title: 'Zamonaviy Interyer Uchun',
     sub: 'Har bir xonadonga iliqlik va tabiiy koʻrk bagʻishlaydi',
@@ -107,7 +107,7 @@ export interface InstagramMediaItem {
 export const INSTAGRAM_MEDIA: InstagramMediaItem[] = [
   {
     id: 'ig-lagancha',
-    src: '/assets/images/showcase-studio.jpg',
+    src: './assets/images/showcase-studio.jpg',
     alt: 'Xiva naqshlari Instagram — chuqur oʻyilgan yongʻoq lagancha',
     title: 'Ichan Qalʼa Islimiy Laganchasi',
     caption: 'Yaxlit qora yongʻoqdan 48 soatlik qoʻl mehnati bilan oʻyilgan.',
@@ -115,7 +115,7 @@ export const INSTAGRAM_MEDIA: InstagramMediaItem[] = [
   },
   {
     id: 'ig-workshop',
-    src: '/assets/images/showcase-workshop.jpg',
+    src: './assets/images/showcase-workshop.jpg',
     alt: 'Xiva naqshlari Instagram — ustaxona jarayoni, lavh va zargarlik qutisi',
     title: 'Lavh va Zargarlik Qutichalari',
     caption: 'Iskana bilan qoʻlda chizilgan va oʻyilgan sovgʻabop toʻplamlar.',
@@ -123,7 +123,7 @@ export const INSTAGRAM_MEDIA: InstagramMediaItem[] = [
   },
   {
     id: 'ig-wax',
-    src: '/assets/images/bento-wax.jpg',
+    src: './assets/images/bento-wax.jpg',
     alt: 'Xiva naqshlari Instagram — asalari mumi bilan pardozlash',
     title: 'Tabiiy Asalari Mumi Pardozi',
     caption: 'Har bir buyum zigʻir moyi va tabiiy mum bilan himoyalanadi.',
@@ -131,7 +131,7 @@ export const INSTAGRAM_MEDIA: InstagramMediaItem[] = [
   },
   {
     id: 'ig-interior',
-    src: '/assets/images/showcase-interior.jpg',
+    src: './assets/images/showcase-interior.jpg',
     alt: 'Xiva naqshlari Instagram — interyer uchun milliy yogʻoch buyumlar',
     title: 'Interyer va Mehmonxona Bezaklari',
     caption: 'Buyurtma asosida istalgan oʻlcham va yogʻoch turida tayyorlanadi.',

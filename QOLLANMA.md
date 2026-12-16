@@ -58,7 +58,16 @@ Loyihada AI token keshlash (prompt caching) va tezkor kontekst uchun maxsus fayl
 
 ---
 
-## 6. Hosting va ishga tushirish
+## 6. GitHub Pages da deploy qilish (muhim!)
+
+Sayt **Vite + React + TypeScript** asosida yozilgani uchun GitHub Pages da oddiy `main` branch papkasini emas, balki **GitHub Actions** orqali yigʻilgan `dist/` papkasini deploy qilish kerak (aks holda oq sahifa chiqadi):
+
+1. Loyihani GitHub repository ga yuklang (`git push`).
+2. GitHub repository → **Settings** → **Pages** boʻlimiga kiring.
+3. **Build and deployment → Source** qismida **"GitHub Actions"** ni tanlang.
+4. `.github/workflows/deploy.yml` avtomatik ishga tushib, `npm run build` qiladi va saytni jonli efirga chiqaradi (`vite.config.ts` dagi `base: './'` tufayli har qanday `/repo-nomi/` manzilida toʻliq ishlaydi).
+
+## 7. Boshqa hosting va ishga tushirish
 
 Saytni **Vercel**, **Netlify** yoki **Cloudflare Pages** ga joylashtirish uchun:
 - Build buyrugʻi: `npm run build`

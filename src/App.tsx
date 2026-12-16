@@ -644,7 +644,7 @@ export default function App() {
                 id="flask-tilt-wrap"
               >
                 <img
-                  src="/assets/images/hero-vessel.jpg"
+                  src="./assets/images/hero-vessel.jpg"
                   alt="Xiva naqshlari — yongʻoq yogʻochidan qoʻlda oʻyilgan milliy naqshli kosa va qadah"
                   className="flask-hero-img"
                   id="hero-flask-img"
@@ -757,7 +757,7 @@ export default function App() {
             >
               <div className="comparison-layer comparison-hot">
                 <img
-                  src="/assets/images/carved-relief.jpg"
+                  src="./assets/images/carved-relief.jpg"
                   alt="Chuqur islimiy va girih naqshlari oʻyilgan tayyor yongʻoq taxta"
                   className="comparison-img"
                 />
@@ -774,7 +774,7 @@ export default function App() {
                 }}
               >
                 <img
-                  src="/assets/images/raw-slab.jpg"
+                  src="./assets/images/raw-slab.jpg"
                   alt="Chizilgan katakchalar va oʻymakorlik iskanalari bilan xom yongʻoq taxta"
                   className="comparison-img"
                 />
@@ -905,7 +905,7 @@ export default function App() {
             <div className="bento-grid" ref={bentoGridRef}>
               <article className="bento-tile bento-tall reveal-tile">
                 <img
-                  src="/assets/images/carved-relief.jpg"
+                  src="./assets/images/carved-relief.jpg"
                   alt="Chuqur oʻyilgan oʻzbek milliy islimiy va girih naqshlari"
                   className="bento-img"
                 />
@@ -919,7 +919,7 @@ export default function App() {
 
               <article className="bento-tile bento-top reveal-tile">
                 <img
-                  src="/assets/images/bento-wax.jpg"
+                  src="./assets/images/bento-wax.jpg"
                   alt="Oʻyilgan yongʻoq yuzasiga tabiiy asalari mumi va zigʻir moyi surtish jarayoni"
                   className="bento-img"
                 />

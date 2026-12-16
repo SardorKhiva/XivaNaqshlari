@@ -1,32 +1,27 @@
 /**
  * @ai-context Xiva naqshlari PWA Service Worker
  * @ai-guide
- * - CACHE_NAME ni yangi mahsulot rasmlari yoki kod o'zgarganda oshiring (masalan: 'xiva-naqshlari-v2').
- * - PRECACHE_URLS ro'yxatiga public/assets/ ichidagi yangi statik fayllarni qo'shing.
- * - Navigatsiya so'rovlari Network-First, statik resurslar esa Stale-While-Revalidate strategiyasi bilan keshlanadi.
+ * - CACHE_NAME ni yangi mahsulot rasmlari yoki kod o'zgarganda oshiring (masalan: 'xiva-naqshlari-v3').
+ * - PRECACHE_URLS ro'yxatiga nisbiy ('./...') manzillar qo'shing (GitHub Pages subpath mosligi uchun).
  */
 
-const CACHE_NAME = 'xiva-naqshlari-v1';
+const CACHE_NAME = 'xiva-naqshlari-v2';
 
 const PRECACHE_URLS = [
-  '/',
-  '/index.html',
-  '/manifest.webmanifest',
-  '/favicon.svg',
-  '/assets/icons/icon-192.png',
-  '/assets/icons/icon-512.png',
-  '/assets/fonts/DMSans-Regular.ttf',
-  '/assets/fonts/DMSans-Medium.ttf',
-  '/assets/fonts/DMSans-Bold.ttf',
-  '/assets/fonts/DMMono-Regular.ttf',
-  '/assets/images/hero-vessel.jpg',
-  '/assets/images/showcase-studio.jpg',
-  '/assets/images/showcase-courtyard.jpg',
-  '/assets/images/showcase-workshop.jpg',
-  '/assets/images/showcase-interior.jpg',
-  '/assets/images/raw-slab.jpg',
-  '/assets/images/carved-relief.jpg',
-  '/assets/images/bento-wax.jpg',
+  './',
+  './index.html',
+  './manifest.webmanifest',
+  './favicon.svg',
+  './assets/icons/icon-192.png',
+  './assets/icons/icon-512.png',
+  './assets/images/hero-vessel.jpg',
+  './assets/images/showcase-studio.jpg',
+  './assets/images/showcase-courtyard.jpg',
+  './assets/images/showcase-workshop.jpg',
+  './assets/images/showcase-interior.jpg',
+  './assets/images/raw-slab.jpg',
+  './assets/images/carved-relief.jpg',
+  './assets/images/bento-wax.jpg',
 ];
 
 self.addEventListener('install', (event) => {
@@ -56,7 +51,6 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // HTML navigations: Network-first with offline cache fallback
   if (request.mode === 'navigate') {
     event.respondWith(
       fetch(request)
@@ -65,12 +59,11 @@ self.addEventListener('fetch', (event) => {
           caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
           return response;
         })
-        .catch(() => caches.match('/index.html'))
+        .catch(() => caches.match('./index.html'))
     );
     return;
   }
 
-  // Static assets (images, fonts, JS, CSS): Stale-while-revalidate
   event.respondWith(
     caches.match(request).then((cached) => {
       const networkFetch = fetch(request)
